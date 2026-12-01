@@ -306,3 +306,20 @@ test('sets up yarn right before installing dependencies in packaging and publish
     expect(steps.filter((s: string) => s === 'Setup yarn')).toHaveLength(1);
   }
 });
+
+test('sets up yarn in publishing jobs of a custom-named release workflow', () => {
+
+  const project = new src.Cdk8sTeamJsiiProject({
+    name: 'root',
+    defaultReleaseBranch: 'k8s-37/main',
+    releaseWorkflowName: 'release-k8s.37',
+  });
+
+  const snapshot = Testing.synth(project);
+  const release = YAML.parse(snapshot['.github/workflows/release-k8s.37.yml']);
+  for (const p of ['npm', 'maven', 'pypi', 'nuget', 'golang']) {
+    const steps = release.jobs[`release_${p}`].steps.map((s: any) => s.name);
+    expect(steps.indexOf('Setup yarn')).toBe(steps.indexOf('Install Dependencies') - 1);
+    expect(steps.filter((s: string) => s === 'Setup yarn')).toHaveLength(1);
+  }
+});
