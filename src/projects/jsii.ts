@@ -123,7 +123,7 @@ export class Cdk8sTeamJsiiProject extends cdk.JsiiProject {
 
     node.limitReleaseConcurrency(this);
     node.autoQueueAutomationPullRequestsOnPush(this);
-    new JsiiJobsYarnSetup(this);
+    new JsiiJobsYarnSetup(this, finalOptions.releaseWorkflowName ?? 'release');
 
   }
 
@@ -139,14 +139,14 @@ export class Cdk8sTeamJsiiProject extends cdk.JsiiProject {
  */
 class JsiiJobsYarnSetup extends Component {
 
-  constructor(private readonly jsiiProject: cdk.JsiiProject) {
+  constructor(private readonly jsiiProject: cdk.JsiiProject, private readonly releaseWorkFlowName: string) {
     super(jsiiProject);
   }
 
   public preSynthesize() {
     this.addToJobs(this.jsiiProject.buildWorkflow!.workflow, /^package-(js|java|python|dotnet|go)$/);
     if (this.jsiiProject.release) {
-      this.addToJobs(this.jsiiProject.github!.tryFindWorkflow('release')!, /^release_(npm|maven|pypi|nuget|golang)$/);
+      this.addToJobs(this.jsiiProject.github!.tryFindWorkflow(this.releaseWorkFlowName)!, /^release_(npm|maven|pypi|nuget|golang)$/);
     }
   }
 
