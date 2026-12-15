@@ -4196,10 +4196,10 @@ pretty-format@30.5.1, pretty-format@^30.0.0:
     "@jest/schemas" "30.5.0"
     ansi-styles "^5.2.0"
 
-projen@^0.105.35:
-  version "0.105.35"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.35.tgz#29fc8772af644ab9225b67cdd5834ad7dd3e5503"
-  integrity sha512-QsxpEkJdWI9f+bzhiZP09PXlHvk8CtUZxER/PtX5Xduhx/B/raGr1Nl3XPUl+IW6cD/67HjLYYgJx+WEaeNoVQ==
+projen@^0.105.36:
+  version "0.105.36"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.36.tgz#2b7b51440d8cbd88e9349aa95f66ac7debcbbc65"
+  integrity sha512-M/uBbr3KHbsymI50J/pcofoSfv1V0Zf2I/tb3UEkWyFJwEncmkNSCD9dNAjuLC2IC4ZQDGDi2kDiwR8Ao7S94g==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
