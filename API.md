@@ -4037,8 +4037,6 @@ public readonly DEFAULT_TS_JEST_TRANFORM_PATTERN: string;
 
 Add a Triage workflow to our repos.
 
-> [https://github.com/marketplace/actions/add-to-github-projects](https://github.com/marketplace/actions/add-to-github-projects)
-
 #### Initializers <a name="Initializers" id="@cdk8s/projen-common.Triage.Initializer"></a>
 
 ```typescript
