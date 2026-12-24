@@ -14,6 +14,7 @@ test('can configure triage pr labels', () => {
 
   const snapshot = Testing.synth(project);
   const triage = YAML.parse(snapshot['.github/workflows/triage.yml']);
+  expect(triage.on).toStrictEqual({ pull_request_target: { types: ['opened'] } });
   expect(Object.keys(triage.jobs)).toStrictEqual(['add-labels-to-pr']);
   expect(triage.jobs['add-labels-to-pr'].steps[0].with.labels).toBe('label1\nlabel2');
 });

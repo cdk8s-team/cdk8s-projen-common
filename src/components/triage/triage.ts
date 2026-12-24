@@ -32,8 +32,6 @@ export interface TriageOptions {
 
 /**
  * Add a Triage workflow to our repos.
- *
- * @see https://github.com/marketplace/actions/add-to-github-projects
  */
 export class Triage extends Component {
 
@@ -42,14 +40,10 @@ export class Triage extends Component {
 
     if (props.prLabels) {
       const workflow = project.github!.addWorkflow('triage');
-      workflow.on({
-        issues: {
-          types: ['opened'],
-        },
-        pullRequest: {
-          types: ['opened'],
-        },
-      });
+
+      // pull_request_target so that PRs from forks also have access to the token.
+      // this is safe because we don't checkout or run any code from the PR.
+      workflow.on({ pullRequestTarget: { types: ['opened'] } });
 
       workflow.addJob('add-labels-to-pr', {
         permissions: { pullRequests: JobPermission.WRITE },
