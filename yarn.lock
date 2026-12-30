@@ -320,9 +320,9 @@
     console-static-text "^0.3.5"
 
 "@dsherret/which@^0.8.0":
-  version "0.8.0"
-  resolved "https://registry.yarnpkg.com/@dsherret/which/-/which-0.8.0.tgz#6bffd64528afbdf4e947a60deff5b6414716a32d"
-  integrity sha512-Fsb8WeKBVvgMcMb2AlDe8EUpCwtB9eXySFHFteo4nvusV23NHpuwtbYDFx/xoJBxSqkoHq8Wn3C1DX2vJR7hRQ==
+  version "0.8.1"
+  resolved "https://registry.yarnpkg.com/@dsherret/which/-/which-0.8.1.tgz#c9faf86fd044b7603784a5a8802001faf648aff8"
+  integrity sha512-+cK2iNMy41RD/ffDBwBjywwVzvwdLh8PfJw3Hdtk0zQmeULl13FKr+u0oMv6UPJw+x2XqNYQ5ZRT+EXzQh27aw==
 
 "@eslint-community/eslint-utils@^4.8.0", "@eslint-community/eslint-utils@^4.9.1":
   version "4.10.1"
@@ -4235,10 +4235,10 @@ pretty-format@30.5.1, pretty-format@^30.0.0:
     "@jest/schemas" "30.5.0"
     ansi-styles "^5.2.0"
 
-projen@^0.105.49:
-  version "0.105.49"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.49.tgz#7bd523f3cad0405016cba8a343b1f206dbbdfe36"
-  integrity sha512-v/gcQGSxia6kOiCqw5wDXzMM2g7q6LQWvqIitcXViFoxnI0sOqveoOwB6CBX7J45UgBfGq5Mf1GDt5Y20C98Sg==
+projen@^0.105.50:
+  version "0.105.50"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.50.tgz#775d52762f2bab953bfa6b8d3c210c3196594512"
+  integrity sha512-stgclZBtBCEP/HMYQDecyvkyZGUBiM/MKXJmTTktT7tidjn0d/Tk+oktGg4Fmk7BWqIjIKIdk5Lz7Bam3Q/vmQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
