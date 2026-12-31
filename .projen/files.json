@@ -9,7 +9,6 @@
     ".github/workflows/build.yml",
     ".github/workflows/pull-request-lint.yml",
     ".github/workflows/release.yml",
-    ".github/workflows/security.yml",
     ".github/workflows/self-mutation.yml",
     ".github/workflows/stale.yml",
     ".github/workflows/upgrade-compiler-dependencies-main.yml",
